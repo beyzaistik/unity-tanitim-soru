@@ -1,0 +1,73 @@
+--SORULAR--
+
+1. "public" olarak tanımlanan bir değişkeni, kodu açmadan nereden değiştirebiliriz?
+A) Hierarchy
+B) Game
+C) Inspector
+D) Toolbar
+
+2. Unity'de oyunun davranışları hangi dille yazılır?
+A) Python
+B) Java
+C) C#
+D) HTML
+
+3. Bir kez hazırlayıp birçok kez kullanabildiğimiz hazır objeye ne denir?
+A) Script
+B) Component
+C) Prefab
+D) Asset Store
+
+4. Editör sürümlerini kurduğumuz ve projelerimizi yönettiğimiz program hangisidir?
+A) Asset Store
+B) Inspector
+C) Package Manager
+D) Unity Hub
+
+5. Sahnedeki objelerin listesi hangi panelde görünür?
+A) Hierarchy
+B) Project
+C) Game
+D) Toolbar
+
+6. Seçili objenin ayarlarını hangi panelde görürüz?
+A) Scene
+B) Inspector
+C) Project
+D) Game
+
+7. Oyuncunun göreceği görüntü, yani kameranın gördüğü şey hangi pencerededir?
+A) Hierarchy
+B) Project
+C) Game
+D) Inspector
+
+8. Bir objeyi taşımak için kullanılan Move aracının kısayol tuşu hangisidir?
+A) Q
+B) W
+C) E
+D) R
+
+9. Bir objeye fizik özelliği katan, örneğin küpün yere düşmesini sağlayan component hangisidir?
+A) Mesh Renderer
+B) Box Collider
+C) Transform
+D) Rigidbody
+
+10. Oyun çalışırken her karede çalışan fonksiyon hangisidir?
+A) Update()
+B) Start()
+C) Rotate()
+D) Build()
+
+--CEVAPLAR--
+1 - C
+2 - C
+3 - B 
+4 - D 
+5 - A 
+6 - B 
+7 - C 
+8 - B 
+9 - D 
+10 - A 
